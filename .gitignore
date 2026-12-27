@@ -1,0 +1,32 @@
+﻿# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Generated exports
+exports/*
+!exports/.gitkeep
+
+# Project backups
+backups/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+
+.streamlit/secrets.toml
+
+csv_test/

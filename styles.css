@@ -1,0 +1,356 @@
+﻿/* Intelligent Lead Management & Outreach
+   Professional SaaS Dashboard Theme */
+
+:root {
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --background: #f4f6fa;
+    --surface: #ffffff;
+    --sidebar: #111827;
+    --sidebar-hover: #243047;
+    --text: #172033;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --success: #16a34a;
+    --danger: #dc2626;
+}
+
+/* Main application */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+[data-testid="stHeader"] {
+    background-color: var(--background);
+}
+
+[data-testid="stAppViewContainer"] {
+    background-color: var(--background);
+}
+
+.block-container {
+    max-width: 1500px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+}
+
+/* Typography */
+
+h1 {
+    color: var(--text);
+    font-size: 2rem !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.8px;
+}
+
+h2 {
+    color: var(--text);
+    font-weight: 700 !important;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    color: var(--text);
+    font-weight: 650 !important;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Professional sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: var(--sidebar);
+    border-right: 1px solid #263247;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #ffffff !important;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: #cbd5e1;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 4px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    border-radius: 8px;
+    padding: 8px 12px;
+    transition: background-color 0.2s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: var(--sidebar-hover);
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: #334155;
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: box-shadow 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text);
+    font-weight: 750;
+}
+
+/* Containers */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: var(--surface);
+    border-color: var(--border);
+    border-radius: 14px;
+}
+
+/* Buttons */
+
+.stApp [data-testid="stButton"] button,
+.stApp [data-testid="stFormSubmitButton"] button {
+    border-radius: 8px;
+    min-height: 44px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stApp button[kind="primary"],
+.stApp button[data-testid="stBaseButton-primary"],
+.stApp button[data-testid="stBaseButton-primaryFormSubmit"] {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: #ffffff !important;
+}
+
+.stApp button[kind="primary"]:hover,
+.stApp button[data-testid="stBaseButton-primary"]:hover,
+.stApp button[data-testid="stBaseButton-primaryFormSubmit"]:hover {
+    background-color: var(--primary-hover) !important;
+    border-color: var(--primary-hover) !important;
+    color: #ffffff !important;
+}
+
+.stApp button[kind="secondary"],
+.stApp button[data-testid="stBaseButton-secondary"] {
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    color: var(--text);
+}
+
+.stApp button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Input fields */
+
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+    border-radius: 8px;
+}
+
+[data-testid="stTextInput"] input:focus,
+[data-testid="stTextArea"] textarea:focus {
+    border-color: var(--primary);
+}
+
+/* Data tables */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Expanders */
+
+[data-testid="stExpander"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+/* Forms */
+
+[data-testid="stForm"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+}
+
+/* Dividers */
+
+hr {
+    border-color: var(--border);
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    h1 {
+        font-size: 1.65rem !important;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 15px;
+    }
+}
+
+/* ==========================================
+   ILMO PROFESSIONAL DASHBOARD
+========================================== */
+
+.ilmo-kpi-card {
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 14px;
+    padding: 24px 22px;
+    min-height: 145px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ilmo-kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.07);
+}
+
+.ilmo-kpi-label {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 1.15px;
+    margin-bottom: 15px;
+}
+
+.ilmo-kpi-value {
+    color: #172033;
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: 750;
+    letter-spacing: -1.2px;
+}
+
+.ilmo-kpi-description {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.ilmo-qualification-card {
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 14px;
+    padding: 22px;
+    min-height: 132px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
+}
+
+.ilmo-hot {
+    border-left: 4px solid #dc6464;
+}
+
+.ilmo-warm {
+    border-left: 4px solid #e5a33b;
+}
+
+.ilmo-cold {
+    border-left: 4px solid #568bd8;
+}
+
+.ilmo-qualification-value {
+    color: #172033;
+    font-size: 30px;
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: #e5eaf2;
+    border-radius: 14px;
+}
+
+div[data-testid="stMetric"] {
+    padding: 5px 2px;
+}
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid #e5eaf2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+section[data-testid="stSidebar"] {
+    background: #111c30;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e2e8f0;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 7px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    border-radius: 8px;
+    padding: 9px 12px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 768px) {
+    .ilmo-kpi-card,
+    .ilmo-qualification-card {
+        padding: 17px;
+        min-height: auto;
+    }
+
+    .ilmo-kpi-value {
+        font-size: 27px;
+    }
+
+    .ilmo-qualification-value {
+        font-size: 25px;
+    }
+}
+
